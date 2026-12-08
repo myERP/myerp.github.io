@@ -9,8 +9,14 @@
     "vendor": { "id": 3, "name": "Office Supplies Co." },
     "date": "2024-03-01",
     "total_amount": 250.00,
-    "category_lines": [
-      { "budget_category": { "id": 5, "name": "Office supplies" }, "amount": 250.00 }
+    "order_lines": [
+      {
+        "description": "Office supplies",
+        "quantity": 1.0,
+        "unit_price_wt": 208.33,
+        "tax_id": 2,
+        "budget_category": { "id": 5, "name": "Office supplies" }
+      }
     ]
   },
   "document_date": "2024-03-01",
